@@ -1,7 +1,10 @@
+import { useState } from "react";
 import "./navbar.css";
-import logo from "../../assets/images/logo.png";
+import logo from "../../assets/images/logo_transparent.png";
 
 function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <nav className="navbar">
 
@@ -10,16 +13,27 @@ function Navbar() {
         <img src={logo} alt="Axens Solutions Logo" />
       </div>
 
-      {/* Navigation Links */}
-      <ul className="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-      </ul>
+      {/* Nav Right: links + CTA */}
+      <div className={`nav-right${menuOpen ? " open" : ""}`}>
+        <ul className="nav-links">
+          <li><a href="#about" onClick={() => setMenuOpen(false)}>About</a></li>
+          <li><a href="#services" onClick={() => setMenuOpen(false)}>Services</a></li>
+          <li><a href="#portfolio" onClick={() => setMenuOpen(false)}>Portfolio</a></li>
+          <li><a href="#pricing" onClick={() => setMenuOpen(false)}>Pricing</a></li>
+        </ul>
+        <button className="nav-btn">Get Started</button>
+      </div>
 
-      {/* CTA */}
-      <button className="nav-btn">Get Started</button>
+      {/* Hamburger (mobile) */}
+      <button
+        className="hamburger"
+        aria-label="Toggle menu"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        <span />
+        <span />
+        <span />
+      </button>
 
     </nav>
   );
