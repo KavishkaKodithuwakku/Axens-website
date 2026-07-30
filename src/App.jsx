@@ -6,6 +6,7 @@ import Services from "./sections/Services/services";
 import WhyUs from "./sections/WhyUs/whyus";
 import FAQ from "./sections/FAQ/faq";
 import CTA from "./sections/CTA/cta";
+import Footer from "./components/Footer/footer";
 
 function App() {
   return (
@@ -17,8 +18,7 @@ function App() {
       <WhyUs />
       <FAQ />
       <CTA />
-
-      {/* Other Sections */}
+      <Footer />
     </>
   );
 }
