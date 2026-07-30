@@ -4,6 +4,7 @@ import Home from "./sections/Home/home";
 import About from "./sections/About/about";
 import Services from "./sections/Services/services";
 import WhyUs from "./sections/WhyUs/whyus";
+import FAQ from "./sections/FAQ/faq";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <About />
       <Services />
       <WhyUs />
+      <FAQ />
 
       {/* Other Sections */}
     </>

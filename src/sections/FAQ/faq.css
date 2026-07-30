@@ -1,0 +1,125 @@
+/* ============================================================
+   FAQ SECTION
+   Colors aligned with Global Design System (index.css)
+   ============================================================ */
+
+.faq {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    padding: 100px 6%;
+}
+
+
+/* ── Header ─────────────────────────────────────────────── */
+
+.faq-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 64px;
+}
+
+.faq-tag {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent-teal);
+    margin-bottom: 16px;
+}
+
+.faq-header h2 {
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--text-light);
+}
+
+.faq-header h2 span {
+    color: var(--accent-teal);
+}
+
+
+/* ── Accordion List ─────────────────────────────────────── */
+
+.faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+    border-top: 1px solid var(--border);
+}
+
+
+/* ── Single Item ────────────────────────────────────────── */
+
+.faq-item {
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* ── Question Button ────────────────────────────────────── */
+
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 26px 0;
+    text-align: left;
+    color: var(--text-light);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    transition: color 0.25s;
+}
+
+.faq-question:hover {
+    color: var(--accent-teal);
+}
+
+.faq-item--open .faq-question {
+    color: var(--text-light);
+}
+
+
+/* ── Chevron ────────────────────────────────────────────── */
+
+.faq-chevron {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--text-muted);
+    transition: transform 0.35s ease, color 0.25s;
+}
+
+.faq-chevron--open {
+    transform: rotate(180deg);
+    color: var(--accent-teal);
+}
+
+
+/* ── Answer ─────────────────────────────────────────────── */
+
+.faq-answer-wrap {
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.faq-answer {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    padding-bottom: 26px;
+    max-width: 740px;
+}
+
+
+/* ── Responsive ─────────────────────────────────────────── */
+
+@media (max-width: 600px) {
+    .faq-question {
+        font-size: 14px;
+    }
+}
