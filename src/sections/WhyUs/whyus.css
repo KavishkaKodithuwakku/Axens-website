@@ -1,0 +1,127 @@
+/* ============================================================
+   WHY CHOOSE AXENS SECTION
+   Colors aligned with Global Design System (index.css)
+   ============================================================ */
+
+.whyus {
+    background: var(--bg-dark);
+    color: var(--text-light);
+    padding: 90px 6%;
+}
+
+
+/* ── Header Row ─────────────────────────────────────────── */
+
+.whyus-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+}
+
+.whyus-title h2 {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--text-light);
+}
+
+.whyus-title h2 span {
+    color: var(--accent-teal);
+}
+
+.whyus-header-desc {
+    flex: 0 0 38%;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    padding-top: 8px;
+}
+
+
+/* ── Cards Row ──────────────────────────────────────────── */
+
+.whyus-cards {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+
+/* ── Single Card ────────────────────────────────────────── */
+
+.whyus-card {
+    background: #0c1523;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 220px;
+    transition: border-color 0.3s, transform 0.3s;
+    cursor: default;
+}
+
+.whyus-card:hover {
+    border-color: rgba(0, 194, 168, 0.35);
+    transform: translateY(-4px);
+}
+
+.whyus-card-icon {
+    width: 28px;
+    height: 28px;
+    color: rgba(255, 255, 255, 0.35);
+    flex-shrink: 0;
+}
+
+.whyus-card-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.whyus-card-body {
+    margin-top: auto;
+}
+
+.whyus-card-body h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-light);
+    margin-bottom: 8px;
+}
+
+.whyus-card-body p {
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text-muted);
+}
+
+
+/* ── Responsive ─────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+    .whyus-header {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .whyus-header-desc {
+        flex: unset;
+        padding-top: 0;
+    }
+
+    .whyus-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .whyus-cards {
+        grid-template-columns: 1fr;
+    }
+}

@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar/navbar";
 import Home from "./sections/Home/home";
 import About from "./sections/About/about";
 import Services from "./sections/Services/services";
+import WhyUs from "./sections/WhyUs/whyus";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Home />
       <About />
       <Services />
+      <WhyUs />
 
       {/* Other Sections */}
     </>
